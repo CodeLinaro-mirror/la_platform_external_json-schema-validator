@@ -7,9 +7,10 @@ third_party {
   identifier {
     type: "Git"
     value: "https://github.com/networknt/json-schema-validator"
+    version: "3416e28db90696e5b091f7b8f99e00d93ad279fe"
+    closest_version: "1.4.0"
     primary_source: true
   }
-  version: "1.4.0"
   last_upgrade_date { year: 2024 month: 3 day: 22 }
   license_type: NOTICE
 }
